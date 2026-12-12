@@ -2,7 +2,7 @@
 using namespace std;
 int main()
 {
-    cout<<"Hello world<<endl;
+    cout<<"Hello world"<<endl;
     vector<int> a={1,0,1,0,1,1,0,1,0,0};
     int i=0,j=a.size()-1;
     cout<<a.size()<<endl;
